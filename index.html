@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="night">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HARUKI | Official Website</title>
+    <meta name="description" content="HARUKI - 35年ローンを背負う、1.5畳の深夜の詩人。サラリーマンとラッパー、二つの顔を持つアーティスト。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@400;700;900&family=Kiwi+Maru:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Sticky Navigation -->
+    <header class="nav-header" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">HARUKI</a>
+            <nav class="nav-menu">
+                <a href="#music" class="nav-link">MUSIC</a>
+                <a href="#about" class="nav-link">ABOUT</a>
+                <a href="#news" class="nav-link">NEWS</a>
+                <a href="#contact" class="nav-link">CONTACT</a>
+            </nav>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <span class="toggle-icon">☀</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="images/haruki_photos.png" alt="HARUKI" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">HARUKI</h1>
+            <p class="hero-tagline">35年ローンを背負う、1.5畳の深夜の詩人</p>
+            <a href="#music" class="cta-button">LISTEN NOW</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Music Section -->
+    <section class="section music-section" id="music">
+        <div class="container">
+            <h2 class="section-title">MUSIC</h2>
+            <div class="music-grid">
+                <article class="album-card">
+                    <div class="album-artwork">
+                        <img src="images/haruki_concept.jpg" alt="ストレスMAX EP">
+                        <div class="play-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <h3 class="album-title">ストレスMAX EP</h3>
+                    <p class="album-info">2025 · 5 tracks</p>
+                </article>
+                <article class="album-card">
+                    <div class="album-artwork placeholder">
+                        <span>COMING SOON</span>
+                    </div>
+                    <h3 class="album-title">稟議書ラプソディー</h3>
+                    <p class="album-info">2025 · TBA</p>
+                </article>
+                <article class="album-card">
+                    <div class="album-artwork">
+                        <img src="images/album_1.5tatami.jpg" alt="2畳の攻防戦">
+                        <div class="play-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <h3 class="album-title">2畳の攻防戦</h3>
+                    <p class="album-info">2025 · 8 tracks</p>
+                </article>
+            </div>
+
+            <!-- Music Video Section -->
+            <div class="mv-section">
+                <h3 class="mv-title">MUSIC VIDEO</h3>
+                <div class="mv-wrapper">
+                    <iframe src="https://www.youtube.com/embed/43p4f5u-roA" title="HARUKI - Music Video" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="streaming-links">
+                <a href="#" class="stream-link" aria-label="Spotify">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" />
+                    </svg>
+                </a>
+                <a href="#" class="stream-link" aria-label="Apple Music">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.401-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.802.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.296-.81a5.417 5.417 0 001.86-2.048c.292-.58.472-1.198.572-1.836.058-.377.095-.758.104-1.14.01-.35.01-.702.01-1.053v-10.8c0-.166-.007-.332-.013-.497zM11.994 17.06c0 .343 0 .685-.005 1.028-.003.151-.038.295-.1.434a.757.757 0 01-.643.437c-.155.016-.312.01-.465-.026a.852.852 0 01-.4-.207 8.79 8.79 0 01-1.03-1.003 6.09 6.09 0 01-1.085-1.772 4.71 4.71 0 01-.3-1.28 3.362 3.362 0 01.197-1.56c.23-.565.565-1.043.99-1.46.63-.62 1.36-1.084 2.158-1.445.218-.1.27-.068.272.172.01.777.003 1.554.003 2.331v4.35zm5.997-5.252c0 .188-.008.377-.024.565a4.09 4.09 0 01-.313 1.252 5.527 5.527 0 01-1.01 1.595c-.45.502-.96.94-1.52 1.32-.115.077-.236.15-.363.217-.092.05-.184.032-.234-.066a.37.37 0 01-.033-.144c-.003-.96-.003-1.92 0-2.88v-5.05c0-.342.002-.683.017-1.024.016-.338.107-.66.255-.96a2.29 2.29 0 01.838-.91c.31-.197.65-.336 1.004-.442a5.3 5.3 0 011.23-.22c.093-.007.123.032.124.12.015.72.018 1.44.028 2.16l.001 4.467z" />
+                    </svg>
+                </a>
+                <a href="#" class="stream-link" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">ABOUT</h2>
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="images/haruki_concept.jpg" alt="HARUKI Concept">
+                </div>
+                <div class="about-content">
+                    <h3 class="about-headline">二つの顔を持つ男</h3>
+                    <p class="about-bio">
+                        <strong>昼の顔：高橋 春樹</strong><br>
+                        32歳、係長。腰が低く、満員電車に揺られ、ストレスMAXの毎日。
+                        35年ローン残高4,800万円、固定資産税に追われる日々。
+                    </p>
+                    <p class="about-bio">
+                        <strong>夜の顔：HARUKI</strong><br>
+                        1.5畳のクローゼット、妻に内緒のオンライン会議用防音室。
+                        ウィスパーボイスで紡ぐリリックは、稟議書と不妊治療の悩みから生まれる。
+                    </p>
+                    <p class="about-quote">
+                        「名前の皮肉：春樹（光）vs クローゼット（闇）」
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="section news-section" id="news">
+        <div class="container">
+            <h2 class="section-title">NEWS</h2>
+            <div class="news-list">
+                <article class="news-item">
+                    <time class="news-date">2025.01.15</time>
+                    <h3 class="news-headline">デビューEP「ストレスMAX」リリース決定</h3>
+                </article>
+                <article class="news-item">
+                    <time class="news-date">2025.02.28</time>
+                    <h3 class="news-headline">1st Single「稟議書ブルース」配信開始</h3>
+                </article>
+                <article class="news-item">
+                    <time class="news-date">2025.03.15</time>
+                    <h3 class="news-headline">クローゼットLIVE Vol.1 開催（オンライン限定）</h3>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-newsletter">
+                    <h3>NEWSLETTER</h3>
+                    <p>最新情報をメールでお届け</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="your@email.com" required>
+                        <button type="submit">登録</button>
+                    </form>
+                </div>
+                <div class="footer-social">
+                    <h3>FOLLOW</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter/X">𝕏</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="YouTube">YT</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HARUKI / TAKAHASHI HARUKI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
